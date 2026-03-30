@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Environment
+.env
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data (large files)
+data/eia_cache/*.json
+data/gas_prices/*.csv
+data/energy_training/*.json
+data/pjm_lmp/*.csv
+
+# Models
+models/*.pkl
+models/*.json
+models/*.joblib
+
+# Logs
+*.log
+logs/
+
+# Credentials
+*.pem
+*.key
